@@ -1,0 +1,19 @@
+# Gradle / build
+.gradle/
+build/
+app/build/
+captures/
+*.iml
+.idea/
+local.properties
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Signing artifacts (keep the release APK, ignore idsig)
+*.apk.idsig
+
+# Keystores (never commit)
+*.jks
+*.keystore

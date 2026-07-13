@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Packages this module should be enabled for in LSPosed.
+         Edit to match your launcher's real package name if it differs. -->
+    <string-array name="xposed_scope">
+        <item>com.android.launcher3</item>
+        <item>com.google.android.apps.nexuslauncher</item>
+        <item>com.miui.home</item>
+        <item>com.hihonor.android.launcher</item>
+        <item>com.huawei.android.launcher</item>
+        <item>com.samsung.android.launcher</item>
+        <item>net.oneplus.launcher</item>
+        <item>com.teslacoilsw.launcher</item>
+        <item>com.microsoft.launcher</item>
+        <item>com.sec.android.app.launcher</item>
+    </string-array>
+</resources>

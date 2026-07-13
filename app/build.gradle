@@ -1,0 +1,18 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'idali.themebadgedicons'
+    compileSdk 34
+    defaultConfig {
+        applicationId "idali.themebadgedicons"
+        minSdk 28
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+    buildTypes { release { minifyEnabled false } }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+dependencies { compileOnly files('libs/api-82.jar') }

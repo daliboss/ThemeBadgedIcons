@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="idali.themebadgedicons">
+
+    <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="34" />
+
+    <!-- We do NOT register any activities; this is a headless module. -->
+    <application
+        android:allowBackup="false"
+        android:hasCode="true"
+        tools:ignore="MissingApplicationIcon">
+
+        <!-- Xposed module metadata (LSPosed reads this). MUST be inside
+             <application>; app-level meta-data placed at manifest root is
+             silently ignored by the package parser, so LSPosed never sees
+             the module. -->
+        <meta-data
+            android:name="xposedmodule"
+            android:value="true" />
+        <meta-data
+            android:name="xposedminversion"
+            android:value="82" />
+        <meta-data
+            android:name="xposeddescription"
+            android:value="Force launcher icon-theming onto badged/file-drawable shortcut icons (contacts, cloned/work, app shortcuts). Nulls IconOptions.setSourceHint so those icons take the themed path. Does NOT remove the badge. Launcher-scoped LSPosed hook, no overlays." />
+        <meta-data
+            android:name="xposedscope"
+            android:resource="@array/xposed_scope" />
+    </application>
+
+</manifest>
