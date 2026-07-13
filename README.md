@@ -83,7 +83,7 @@ ROM's built-in Iconify/overlay theming (different layer entirely).
 1. **Install** [`ThemeBadgedIcons-release.apk`](ThemeBadgedIcons-release.apk).
 2. Open **LSPosed → Modules → ThemeBadgedIcons → enable**.
 3. **Scope** it to your launcher (e.g. `com.android.launcher3`).
-4. **Reboot** (or force-stop + restart the launcher).
+4. **Reboot** your device.
 
 > [!WARNING]
 > ### 🔁 After reboot: refresh existing badged icons
