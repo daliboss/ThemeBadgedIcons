@@ -87,18 +87,20 @@ ROM's built-in Iconify/overlay theming (different layer entirely).
 
 > [!WARNING]
 > ### 🔁 After reboot: refresh existing badged icons
-> Icons the launcher already cached **won't change automatically**. For each
-> already-placed badged shortcut (contacts, app shortcuts, cloned/work icons):
+> Icons the launcher already cached **won't change automatically** — you need to
+> rebuild them once.
 >
-> **remove the icon from your home screen, then add it again.**
+> #### ✅ Easiest way (recommended)
+> Go to **Settings → Wallpaper & style → Themed icons** and toggle it
+> **off, then on**. This rebuilds *every* icon through the hooked path at once —
+> no need to touch your layout.
 >
-> The freshly-created shortcut is built through the hooked path and comes out
-> themed. (Clearing the launcher's storage/cache and rebooting also works, but
-> that wipes your layout — removing & re-adding the specific icons is the safe way.)
+> #### Alternative (per-icon)
+> For a specific badged shortcut (contacts, app shortcuts, cloned/work icons),
+> **remove it from your home screen, then add it again** — the freshly-created
+> shortcut is built through the hooked path and comes out themed.
 >
-> **Easiest refresh:** instead of re-adding icons one by one, just go to
-> **Settings → Wallpaper & style → Themed icons** and toggle it **off then on**.
-> That forces the launcher to rebuild every icon through the hooked path at once.
+> <sub>(Clearing the launcher's storage/cache + rebooting also works, but that wipes your layout — use the toggle instead.)</sub>
 
 5. Verify it engaged:
    ```bash
