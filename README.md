@@ -31,7 +31,8 @@ path just like every other icon.
 
 | Before | After |
 |:---:|:---:|
-| Badged icon = full color, unthemed<br>Badge = themed | Badged icon = **themed**<br>Badge = themed |
+| <img src="docs/before.jpg" width="300" alt="Before: badged icons unthemed, full color"> | <img src="docs/after.jpg" width="300" alt="After: badged icons themed"> |
+| Badged icons stay full color, unthemed | Badged icons are **themed** (badge kept) |
 
 ---
 
@@ -94,6 +95,10 @@ ROM's built-in Iconify/overlay theming (different layer entirely).
 > The freshly-created shortcut is built through the hooked path and comes out
 > themed. (Clearing the launcher's storage/cache and rebooting also works, but
 > that wipes your layout — removing & re-adding the specific icons is the safe way.)
+>
+> **Easiest refresh:** instead of re-adding icons one by one, just go to
+> **Settings → Wallpaper & style → Themed icons** and toggle it **off then on**.
+> That forces the launcher to rebuild every icon through the hooked path at once.
 
 5. Verify it engaged:
    ```bash
